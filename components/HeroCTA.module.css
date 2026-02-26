@@ -1,0 +1,54 @@
+.wrapper {
+  margin-top: 28px;
+    margin-bottom: 11rem;
+}
+
+.subtitle {
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #425466;
+  max-width: 200rem;
+  margin-bottom: 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top:50px ;
+}
+
+.primary {
+  background: #635bff;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.primary:hover {
+  background: #564df0;
+  transform: translateY(-1px);
+}
+
+.secondary {
+  background: #635bff;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.secondary:hover {
+  transform: translateY(-1px);
+
+}

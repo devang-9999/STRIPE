@@ -1,0 +1,100 @@
+.wrapper {
+  padding: 80px;
+  background: #f6f9fc;
+  font-family: sans-serif;
+}
+
+.topSection h2 {
+  font-size: 28px;
+  font-weight: 500;
+  max-width: 800px;
+}
+
+.topSection span {
+  color: #6b7c93;
+}
+
+.enterpriseRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  gap: 40px;
+}
+
+.left h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.primaryBtn {
+  background: #635bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.right {
+  max-width: 400px;
+  color: #6b7c93;
+}
+
+.caseHeader {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.companyInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+}
+
+.badge {
+  width: 32px;
+  height: 32px;
+  background: #ffcc00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.secondaryBtn {
+  background: transparent;
+  border: 1px solid #cfd7df;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  margin-top: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.imageWrapper:hover .image {
+  transform: scale(1.05);
+}
+
+.stats {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #6b7c93;
+}

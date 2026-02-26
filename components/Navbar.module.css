@@ -1,0 +1,106 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+.nav {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 18px 24px;
+  height: 4rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  backdrop-filter: blur(20px);
+  background:transparent;
+  border-radius: 14px;
+}
+
+.nav:hover {
+  background: rgba(255, 255, 255, 0.6);
+  opacity: 100%;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: 900;
+  text-decoration: none;
+  color: black;
+}
+
+.links {
+  display: flex;
+  gap: 28px;
+  font-size: 14px;
+}
+
+.links button,
+.links a {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+  text-decoration: none;
+  font-weight: 550;
+  font-size: medium;
+}
+
+.links button:hover,
+.links a:hover {
+  color: rgb(34, 31, 31);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.signin {
+  background: #fcfcfc;
+  color: rgb(255, 132, 32);
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: medium;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.signin:hover {
+  color: black;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.cta {
+  background: #635bff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: medium;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.cta:hover {
+  background: #564df0;
+}
+
+@media (max-width: 900px) {
+  .links {
+    display: none;
+  }
+}

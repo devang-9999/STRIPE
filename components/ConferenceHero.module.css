@@ -1,0 +1,68 @@
+.wrapper {
+  padding: 40px 80px;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  color: white;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.topLeft h1 {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.1;
+  max-width: 500px;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: white;
+  color: #635bff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.bottomLeft {
+  position: absolute;
+  bottom: 30px;
+  left: 60px;
+  font-size: 20px;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.bottomCenter {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bottomRight {
+  position: absolute;
+  bottom: 30px;
+  right: 60px;
+  text-align: right;
+}

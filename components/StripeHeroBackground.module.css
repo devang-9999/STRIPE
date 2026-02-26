@@ -1,0 +1,77 @@
+.wrapper {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+
+.waveContainer {
+  position: absolute;
+  top: -10%;
+  right: -15%;
+  width: 75vw;
+  height: 130vh;
+
+  animation: slowFloat 25s ease-in-out infinite alternate;
+}
+
+.wave {
+  object-fit: contain;
+  object-position: right center;
+  filter: saturate(1.1) contrast(1.05);
+}
+
+
+.waveContainer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to left,
+    rgba(246, 249, 252, 0) 60%,
+    rgba(246, 249, 252, 1) 100%
+  );
+}
+
+
+
+.glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;
+  height: 100%;
+
+  background: radial-gradient(
+    circle at 70% 40%,
+    rgba(255, 120, 200, 0.35),
+    transparent 60%
+  );
+
+  filter: blur(120px);
+  mix-blend-mode: screen;
+}
+
+
+.noise {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.03;
+  mix-blend-mode: overlay;
+}
+
+
+
+@keyframes slowFloat {
+  0% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateX(60px) rotate(4deg);
+  }
+}
